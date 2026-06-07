@@ -328,6 +328,17 @@
 
   // navbar background on scroll
   const nav = $("#nav");
+
+  // mobile menu toggle
+  const navToggle = $("#navToggle");
+  const closeMenu = () => { nav.classList.remove("open"); navToggle.setAttribute("aria-expanded", "false"); };
+  navToggle.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$("#navLinks a").forEach((a) => a.addEventListener("click", closeMenu));
+  document.addEventListener("keydown", (e) => e.key === "Escape" && closeMenu());
+
   const onScroll = () => nav.classList.toggle("scrolled", window.scrollY > 40);
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });

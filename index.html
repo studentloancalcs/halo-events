@@ -35,19 +35,24 @@
     <a class="nav__logo" href="#top" aria-label="Halo Events home">
       <img src="" id="logoImg" alt="Halo Events" />
     </a>
-    <nav class="nav__links">
+    <nav class="nav__links" id="navLinks">
       <a href="#shop">Rentals</a>
       <a href="#services">Services</a>
       <a href="#about">Why Halo</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="cart-btn" id="cartBtn" aria-label="Open cart">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
-        <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
-        <path d="M2 3h2.2l2.3 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 7H6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="cart-btn__count" id="cartCount">0</span>
-    </button>
+    <div class="nav__actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+          <path d="M2 3h2.2l2.3 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 7H6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </header>
 
   <!-- ===== Hero ===== -->
