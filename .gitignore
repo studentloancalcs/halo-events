@@ -1,0 +1,8 @@
+# Local tooling / preview config
+.claude/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
+node_modules/

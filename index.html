@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halo Events — Premium Event Rentals</title>
+  <meta name="description" content="Lounge & LED furniture, photo booths, cabanas, lighting and audio rentals for unforgettable events across Southern California, Las Vegas & Phoenix." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Page-load preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__halo"></div>
+    <img src="" id="preLogo" alt="Halo Events" />
+  </div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Cursor glow follower -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Animated background glow -->
+  <div class="bg-aura" aria-hidden="true">
+    <span class="aura aura-1"></span>
+    <span class="aura aura-2"></span>
+    <span class="aura aura-3"></span>
+  </div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="Halo Events home">
+      <img src="" id="logoImg" alt="Halo Events" />
+    </a>
+    <nav class="nav__links">
+      <a href="#shop">Rentals</a>
+      <a href="#services">Services</a>
+      <a href="#about">Why Halo</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+        <path d="M2 3h2.2l2.3 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 7H6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="cart-btn__count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="hero__inner">
+      <p class="hero__eyebrow reveal">Premium Event Rentals · Since 2016</p>
+      <h1 class="hero__title">
+        <span class="reveal-word">Set</span>
+        <span class="reveal-word">the</span>
+        <span class="reveal-word grad">scene.</span>
+        <br/>
+        <span class="reveal-word">Own</span>
+        <span class="reveal-word">the</span>
+        <span class="reveal-word grad">night.</span>
+      </h1>
+      <p class="hero__sub reveal">
+        Lounge & LED furniture, photo booths, cabanas, lighting and sound —
+        delivered and styled for unforgettable events.
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#shop" class="btn btn--primary magnetic">Browse Rentals</a>
+        <a href="#contact" class="btn btn--ghost magnetic">Get a Quote</a>
+      </div>
+      <div class="hero__stats reveal">
+        <div><strong data-count="500">0</strong><span>Happy customers</span></div>
+        <div><strong data-count="9">0</strong><span>Years of events</span></div>
+        <div><strong data-count="3">0</strong><span>States served</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ===== Category rail ===== -->
+  <section class="cats" id="categories">
+    <div class="cats__track" id="catChips"></div>
+  </section>
+
+  <!-- ===== Shop ===== -->
+  <section class="shop" id="shop">
+    <div class="section-head reveal">
+      <h2>The <span class="grad">Collection</span></h2>
+      <p>Tap a category to filter. Add what you love to your cart and we'll lock in your date.</p>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="shop-body" id="grid"></div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="services" id="services">
+    <div class="section-head reveal">
+      <h2>Full-Service <span class="grad">Production</span></h2>
+      <p>Beyond rentals — quoted per event and tailored to your venue.</p>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </section>
+
+  <!-- ===== About / Why ===== -->
+  <section class="about" id="about">
+    <div class="about__media reveal">
+      <div class="about__halo"></div>
+    </div>
+    <div class="about__body">
+      <h2 class="reveal">Low prices. <span class="grad">Great service.</span></h2>
+      <p class="reveal">From intimate gatherings to full-scale productions, Halo Events brings
+        the furniture, lighting, sound and energy that make a room come alive. We deliver,
+        set up and style — so you can stay in the moment.</p>
+      <ul class="about__list">
+        <li class="reveal"><span>01</span>Delivery, setup & teardown handled by our crew</li>
+        <li class="reveal"><span>02</span>Curated LED & lounge collections that photograph beautifully</li>
+        <li class="reveal"><span>03</span>On-site technicians for audio, lighting & photo booths</li>
+        <li class="reveal"><span>04</span>Serving Southern California, Las Vegas & Phoenix</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="contact" id="contact">
+    <div class="contact__card reveal">
+      <h2>Let's plan your <span class="grad">event</span></h2>
+      <p>Reserve your date or ask us anything — we usually reply same day.</p>
+      <div class="contact__row">
+        <a class="btn btn--primary magnetic" id="bookLink" target="_blank" rel="noopener">Check Your Date</a>
+        <a class="btn btn--ghost magnetic" id="phoneLink"></a>
+      </div>
+      <a class="contact__mail" id="mailLink"></a>
+      <p class="contact__areas" id="areas"></p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <img src="" id="footLogo" alt="Halo Events" />
+    <p>© <span id="yr"></span> Halo Events · Premium Event Rentals</p>
+  </footer>
+
+  <!-- ===== Cart drawer ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart" id="cart" aria-label="Shopping cart">
+    <div class="cart__head">
+      <h3>Your Cart</h3>
+      <button id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__foot">
+      <div class="cart__total"><span>Estimated total</span><strong id="cartTotal">$0</strong></div>
+      <p class="cart__note">Nightly rental estimate. Final quote confirmed with your date & delivery.</p>
+      <a class="btn btn--primary btn--block magnetic" id="checkoutBtn" target="_blank" rel="noopener">Reserve These Items</a>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
